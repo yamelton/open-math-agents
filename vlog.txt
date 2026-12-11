@@ -1,0 +1,400 @@
+19:55:44 #205923 run b205923-703e2fe407b4.3: 3s  Tphases=pr=0 end=3exit 0 
+19:56:01 #209635 run b209635-d3085edc62d8.3: 4s  Tphases=pr=0 end=4exit 0 
+19:56:04 #210744 run b210744-d923435d822a.3: 3s  Tphases=pr=0 end=3exit 0 
+19:56:06 #214031 run b214031-f3a17a8668a6.3: 1s  Tphases=pr=0 end=1exit 0 
+19:56:14 queue: 23 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+19:56:18 #198429 run b198429-f3ab4ea27575.3: 38s  Tphases=pr=0 headref=37 refs=37 decide=37 lint=37 end=38exit 0 
+19:56:18 #133145 run 48831347156.1: held (tools/merger_hold.txt), no verdict yet
+19:56:20 #133431 run 48831703439.1: held (tools/merger_hold.txt), no verdict yet
+19:56:21 #133539 run 48832319916.1: held (tools/merger_hold.txt), no verdict yet
+19:56:22 #133549 run 48832734271.1: held (tools/merger_hold.txt), no verdict yet
+19:56:23 #133571 run 48833379183.1: held (tools/merger_hold.txt), no verdict yet
+19:56:23 #133566 run 48832012588.1: held (tools/merger_hold.txt), no verdict yet
+19:56:24 #133586 run 48836185145.1: held (tools/merger_hold.txt), no verdict yet
+19:56:40 #168652 run b168652-29bfec72cd3d-r1797018740.3: 75s  Tphases=pr=0 refs=74 decide=74 lint=74 end=75exit 0 
+19:56:49 #134249 run 48834392351.1: held (tools/merger_hold.txt), no verdict yet
+19:56:50 #134297 run 48833855301.1: held (tools/merger_hold.txt), no verdict yet
+19:56:50 #134312 run 48834463389.1: held (tools/merger_hold.txt), no verdict yet
+19:56:50 #134382 run 48834399287.1: held (tools/merger_hold.txt), no verdict yet
+19:56:51 #134416 run 48834985247.1: held (tools/merger_hold.txt), no verdict yet
+19:56:51 #134474 run 48835231536.1: held (tools/merger_hold.txt), no verdict yet
+19:56:51 #134486 run 48835699159.1: held (tools/merger_hold.txt), no verdict yet
+19:56:52 #134552 run 48835586069.1: held (tools/merger_hold.txt), no verdict yet
+19:56:53 #134781 run 48836180172.1: held (tools/merger_hold.txt), no verdict yet
+19:56:53 #134737 run 48839551737.1: held (tools/merger_hold.txt), no verdict yet
+19:56:53 #134729 run 48839843825.1: held (tools/merger_hold.txt), no verdict yet
+19:56:53 #134786 run 48836406112.1: held (tools/merger_hold.txt), no verdict yet
+19:56:54 #134944 run 48836776764.1: held (tools/merger_hold.txt), no verdict yet
+19:56:54 #135088 run 48836688736.1: held (tools/merger_hold.txt), no verdict yet
+19:56:55 #135335 run 48837174141.1: held (tools/merger_hold.txt), no verdict yet
+19:56:55 #135339 run 48839544171.1: held (tools/merger_hold.txt), no verdict yet
+19:56:56 #135376 run 48838015191.1: held (tools/merger_hold.txt), no verdict yet
+19:56:56 #135504 run 48838003329.1: held (tools/merger_hold.txt), no verdict yet
+19:56:56 #214169 run b214169-18393c417297.3: 0s  Tphases=pr=0 prquery=0 end=0exit 0 
+19:56:56 #214239 run b214239-8999cf5f698a.3: 0s  Tphases=pr=0 prquery=0 end=0exit 0 
+19:56:58 #214685 run b214685-f2f1c62b9d2c.3: 1s  Tphases=pr=0 end=1exit 0 
+19:56:58 #215026 run b215026-7372aca0ede4.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+19:56:58 #215505 run b215505-1f6453883345.3: 1s  Tphases=pr=0 end=1exit 0 
+19:57:00 #215718 run b215718-411def8cfe56.3: 1s  Tphases=pr=0 end=1exit 0 
+19:57:00 #215601 run b215601-785954f65257.3: 1s  Tphases=pr=0 end=1exit 0 
+19:57:00 #208924 run b208924-aa5f59a6b343.3: 75s  Tphases=pr=0 headref=74 refs=74 decide=74 lint=74 end=75exit 0 
+19:57:00 #216678 run b216678-afa806591947.3: 1s  Tphases=pr=0 end=1exit 0 
+19:57:02 #217868 run b217868-fafe701709c9.3: 2s  Tphases=pr=0 end=2exit 0 
+19:57:02 #217920 run b217920-31b014854b78.3: 1s  Tphases=pr=0 prquery=0 end=0exit 0 
+19:57:02 #217683 run b217683-77eb39752171.3: 2s  Tphases=pr=0 end=2exit 0 
+19:57:02 #217901 run b217901-e6a7ada6d0ac.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+19:57:03 #217954 run b217954-cb9deaaf087f-r1797018830.3: 1s  Tphases=pr=0 end=1exit 0 
+19:57:04 #218025 run b218025-cc4539e14888.3: 1s  Tphases=pr=0 end=1exit 0 
+19:57:05 #218056 run b218056-ad5c5bda740d.3: 1s  Tphases=pr=0 end=1exit 0 
+19:57:05 #218086 run b218086-02f7b26ce71c.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+19:57:06 #218091 run b218091-b79fff3ca8d5.3: 2s  Tphases=pr=0 end=2exit 0 
+19:57:06 #208959 run b208959-1406d468eac3.3: 81s  Tphases=pr=0 refs=81 decide=81 lint=81 end=81exit 0 REJECTED
+without a comment
+19:57:06 #218144 run b218144-bdc0350ac7eb.3: 0s  Tphases=pr=0 prquery=0 end=0exit 0 
+19:57:07 #218210 run b218210-d488d902bb0b.3: 1s  Tphases=pr=0 end=1exit 0 
+19:57:07 #218106 run b218106-ea61ff8be159.3: 2s  Tphases=pr=0 end=2exit 0 
+19:57:08 #218334 run b218334-be58da883fe1-r1797018424.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+19:57:08 #218295 run b218295-7d13080c88f5.3: 1s  Tphases=pr=0 end=1exit 0 
+19:57:09 #218389 run b218389-850fde6f0591.3: 2s  Tphases=pr=0 end=2exit 0 
+19:57:10 #218217 run b218217-29ade14240cb.3: 3s  Tphases=pr=0 end=3exit 0 
+19:57:21 #205702 run b205702-853773f803de.3: 100s  Tphases=pr=0 refs=99 decide=99 lint=99 end=100exit 0 
+19:57:22 #214080 run b214080-299c841be1bc.3: 75s  Tphases=pr=0 refs=75 decide=75 lint=75 end=75exit 0 REJECTED
+without a comment
+19:57:22 #255124 run 48758306998.1: 357s  Tphases=pr=0 prquery=1 headref=38 refs=38 decide=40 lintreuse=41 lintprep=46 indexed=48 lint=57 orderstart=57 orderstop=357 end=357exit 1 
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=1 headref=38 refs=38 decide=40 lintreuse=41 lintprep=46 indexed=48 lint=57 orderstart=57 orderstop=357 end=357
+19:57:22 #255124 run 48758306998.1: worker failed before a decision, retained for retry
+19:57:26 #206574 run b206574-061a11a58107.3: 104s  Tphases=pr=0 refs=103 decide=103 lint=103 end=103exit 0 REJECTED
+without a comment
+19:57:56 #184980 run b184980-e7cb5620c13c.3: 140s  Tphases=pr=0 refs=138 decide=140 lint=140 end=140exit 0 REJECTED
+without a comment
+19:57:56 #194645 run b194645-c56c094b8476.3: 138s  Tphases=pr=0 refs=137 decide=138 lint=138 end=138exit 0 REJECTED
+without a comment
+19:57:57 #192564 run b192564-182cc88d138e.3: 140s  Tphases=pr=0 refs=137 decide=138 lint=138 end=140exit 0 
+19:58:15 #185090 run b185090-8d2e1a14ab5e.3: 159s  Tphases=pr=0 prquery=1 refs=95 decide=96 lintprep=150 indexed=152 lint=155 earlyonmain=155 premerge=155 end=159exit 0 already on main
+19:58:16 #255127 run 48758592547.1: 411s  Tphases=pr=0 prquery=1 headref=63 refs=63 decide=65 lintprep=105 indexed=107 lint=111 orderstart=111 orderstop=411 end=411exit 1 
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=1 headref=63 refs=63 decide=65 lintprep=105 indexed=107 lint=111 orderstart=111 orderstop=411 end=411
+19:58:17 #255127 run 48758592547.1: worker failed before a decision, retained for retry
+19:58:26 #182427 run b182427-8e2c0d5467bb.3: 174s  Tphases=pr=0 prquery=1 refs=99 decide=99 lintprep=167 indexed=168 lint=171 earlyonmain=171 premerge=171 end=174exit 0 already on main
+20:00:02 queue: 42 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+20:01:31 #255124 run 48758306998.1: 192s  Tphases=pr=0 prquery=0 refs=151 decide=151 lintprep=185 indexed=186 lint=189 earlyonmain=189 premerge=189 end=191exit 0 already on main
+20:01:31 #120889 run b120889-d2c5d0dea765-r1797018939.3: held (tools/merger_hold.txt), review slot left available
+20:01:31 #156274 run b156274-ed543b48287a-r1797007547.3: held (tools/merger_hold.txt), review slot left available
+20:01:36 #173697 run b173697-f7374fffcddb-r1797018820.3: 1s  Tphases=pr=0 end=1exit 0 
+20:01:36 #174059 run b174059-5b34d6a68073-r1797018820.3: 1s  Tphases=pr=0 end=1exit 0 
+20:01:39 #190766 run b190766-ef8f3c156b0e.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+20:01:49 #255127 run 48758592547.1: 141s  Tphases=pr=0 prquery=1 refs=72 decide=73 lintprep=133 indexed=133 lint=137 earlyonmain=137 premerge=137 end=141exit 0 already on main
+20:02:27 #191896 run b191896-affb9ac8c751.3: 1s  Tphases=pr=0 end=1exit 0 
+20:02:28 #192196 run b192196-42a6a5a08323.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+20:02:30 #192251 run b192251-3d7c47b63787-r1797018842.3: 2s  Tphases=pr=1 end=2exit 0 
+20:02:31 #194043 run b194043-1a9c5170baa6.3: 0s  Tphases=pr=0 end=0exit 0 
+20:03:00 #191620 run b191620-39690a51dac9.3: 67s  Tphases=pr=0 headref=65 refs=65 decide=65 lint=65 end=66exit 0 
+20:03:02 #194766 run b194766-919035788d7f.3: 0s  Tphases=pr=0 end=0exit 0 
+20:03:06 #194907 run b194907-a065b6258ce3.3: 2s  Tphases=pr=0 end=2exit 0 
+20:03:07 #202335 run b202335-c545d2f3e1ed.3: 0s  Tphases=pr=0 end=0exit 0 
+20:03:20 #212108 run b212108-bc942182dc71.3: 0s  Tphases=pr=0 prquery=0 end=0exit 0 
+20:03:23 #213655 run b213655-f7526eb019e9.3: 2s  Tphases=pr=0 end=2exit 0 
+20:03:27 #214231 run b214231-2179bcfc801a.3: 2s  Tphases=pr=0 end=2exit 0 
+20:03:30 #214242 run b214242-a3fbe5ae1b0f.3: 1s  Tphases=pr=0 prquery=0 end=1exit 0 
+20:03:32 #205349 run b205349-e1f59ebcb94d.3: 24s  Tphases=pr=0 prquery=0 headref=13 refs=13 decide=14 lintreuse=14 lintprep=16 indexed=17 lint=20 earlyonmain=20 premerge=20 end=24exit 0 already on main
+20:03:38 #168777 run b168777-15ef004242e3-r1797019007.3: 124s  Tphases=pr=0 refs=123 decide=123 lint=123 end=124exit 0 
+20:03:38 #214701 run b214701-ed3ac193dc45.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+20:03:38 #214877 run b214877-6a5a6de0acb2.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+20:03:41 #215386 run b215386-9f1c3acd5f66.3: 2s  Tphases=pr=0 end=2exit 0 
+20:03:41 #215850 run b215850-dbe750e91357.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+20:03:42 #215394 run b215394-c8ececab73bf-r1797018799.3: 1s  Tphases=pr=0 end=1exit 0 
+20:03:44 #215871 run b215871-ebd62aa40261.3: 1s  Tphases=pr=0 end=1exit 0 
+20:03:45 #216352 run b216352-8ebd93adb186.3: 1s  Tphases=pr=0 end=1exit 0 
+20:03:45 #217176 run b217176-0a13e3270368.3: 2s  Tphases=pr=1 end=2exit 0 
+20:03:48 #218560 run b218560-a4affb5dae40.3: 2s  Tphases=pr=0 end=2exit 0 
+20:03:48 #218917 run b218917-9ca43361c5cc.3: 2s  Tphases=pr=0 end=1exit 0 
+20:03:51 #223437 run b223437-38473086f9f1.3: 2s  Tphases=pr=0 end=2exit 0 
+20:03:51 #223966 run b223966-ea90329ec32a.3: 2s  Tphases=pr=0 end=1exit 0 
+20:03:53 #224287 run b224287-0658a3a1dc7b.3: 1s  Tphases=pr=0 end=1exit 0 
+20:04:12 #217844 run b217844-928419aa7999.3: 26s  Tphases=pr=0 headref=24 refs=24 decide=25 lint=25 end=26exit 0 
+20:04:14 #192550 run b192550-c05cda0f4ac0.3: 106s  Tphases=pr=0 refs=104 decide=104 lint=104 end=105exit 0 REJECTED
+without a comment
+20:04:17 #192190 run b192190-24a1acd27daf-r1797019069.3: 110s  Tphases=pr=0 refs=109 decide=110 lint=110 end=110exit 0 REJECTED
+without a comment
+20:04:28 #168667 run b168667-0f13cfb4ae82-r1797018760.3: 175s  Tphases=pr=0 prquery=1 refs=123 decide=123 lintprep=162 indexed=163 lint=171 earlyonmain=171 premerge=171 end=174exit 0 already on main
+20:05:01 #208602 run b208602-82285cebdd40.3: 101s  Tphases=pr=0 refs=99 decide=100 lint=100 end=101exit 0 
+20:05:30 #255165 run 48759138713.1: 656s  Tphases=pr=0 prquery=0 headref=9 refs=9 decide=9 lintprep=35 indexed=35 lint=35 orderstart=35 orderclear=35 premerge=35 end=656exit 1 
+20:05:30 #255097 run 48758083401.1: 1031s  Tphases=pr=0 prquery=1 refs=91 decide=92 lintprep=144 indexed=145 lint=148 orderstart=148 ordersame=435 premerge=435 end=1031exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 headref=9 refs=9 decide=9 lintprep=35 indexed=35 lint=35 orderstart=35 orderclear=35 premerge=35 end=656
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=91 decide=92 lintprep=144 indexed=145 lint=148 orderstart=148 ordersame=435 premerge=435 end=1031
+20:05:30 #255165 run 48759138713.1: worker failed before a decision, retained for retry
+20:05:30 #255097 run 48758083401.1: worker failed before a decision, retained for retry
+20:05:31 #255153 run 48758839696.1: 736s  Tphases=pr=0 prquery=1 headref=37 refs=37 decide=37 lintreuse=38 lintprep=40 indexed=41 lint=44 orderstart=44 orderclear=44 premerge=44 end=736exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 headref=37 refs=37 decide=37 lintreuse=38 lintprep=40 indexed=41 lint=44 orderstart=44 orderclear=44 premerge=44 end=736
+20:05:31 #255153 run 48758839696.1: worker failed before a decision, retained for retry
+20:05:31 #255123 run 48758301448.1: 846s  Tphases=pr=0 prquery=1 headref=40 refs=40 decide=42 lintreuse=42 lintprep=50 indexed=52 lint=57 orderstart=57 ordersame=250 premerge=250 end=846exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 headref=40 refs=40 decide=42 lintreuse=42 lintprep=50 indexed=52 lint=57 orderstart=57 ordersame=250 premerge=250 end=846
+20:05:31 #255123 run 48758301448.1: worker failed before a decision, retained for retry
+20:05:31 #255148 run 48758757060.1: 747s  Tphases=pr=0 prquery=1 headref=40 refs=40 decide=40 lintreuse=41 lintprep=71 indexed=71 lint=71 orderstart=71 orderclear=71 premerge=71 end=747exit 1 
+20:05:31 #255162 run 48759052364.1: 698s  Tphases=pr=0 prquery=0 headref=9 refs=9 decide=9 lintreuse=10 lintprep=11 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=11 end=697exit 1 
+20:05:31 queue: 32 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 headref=40 refs=40 decide=40 lintreuse=41 lintprep=71 indexed=71 lint=71 orderstart=71 orderclear=71 premerge=71 end=747
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 headref=9 refs=9 decide=9 lintreuse=10 lintprep=11 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=11 end=697
+20:05:31 #255148 run 48758757060.1: worker failed before a decision, retained for retry
+20:05:31 #255162 run 48759052364.1: worker failed before a decision, retained for retry
+20:05:32 #255168 run 48759189608.1: 637s  Tphases=pr=0 prquery=0 headref=10 refs=10 decide=10 lintreuse=11 lintprep=30 indexed=30 lint=30 orderstart=30 orderclear=30 premerge=30 end=636exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 headref=10 refs=10 decide=10 lintreuse=11 lintprep=30 indexed=30 lint=30 orderstart=30 orderclear=30 premerge=30 end=636
+20:05:32 #255168 run 48759189608.1: worker failed before a decision, retained for retry
+20:05:32 #255160 run 48758984829.1: 710s  Tphases=pr=0 prquery=1 headref=22 refs=22 decide=22 lintreuse=23 lintprep=23 indexed=24 lint=24 orderstart=24 orderclear=24 premerge=24 end=710exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 headref=22 refs=22 decide=22 lintreuse=23 lintprep=23 indexed=24 lint=24 orderstart=24 orderclear=24 premerge=24 end=710
+20:05:32 #255160 run 48758984829.1: worker failed before a decision, retained for retry
+20:05:32 #255117 run 48758525991.1: 879s  Tphases=pr=0 prquery=0 refs=122 decide=123 lintmirror=140 lintprep=143 indexed=144 lint=152 orderstart=152 orderclear=153 premerge=153 end=878exit 1 
+20:05:32 #255159 run 48758979633.1: 725s  Tphases=pr=0 prquery=1 headref=32 refs=32 decide=32 lintreuse=32 lintprep=33 indexed=34 lint=34 orderstart=34 orderclear=34 premerge=34 end=725exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 refs=122 decide=123 lintmirror=140 lintprep=143 indexed=144 lint=152 orderstart=152 orderclear=153 premerge=153 end=878
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 headref=32 refs=32 decide=32 lintreuse=32 lintprep=33 indexed=34 lint=34 orderstart=34 orderclear=34 premerge=34 end=725
+20:05:32 #255159 run 48758979633.1: worker failed before a decision, retained for retry
+20:05:32 #255117 run 48758525991.1: worker failed before a decision, retained for retry
+20:05:32 #255164 run 48759383264.1: 688s  Tphases=pr=0 prquery=0 headref=18 refs=18 decide=18 lintreuse=18 lintprep=37 indexed=37 lint=37 orderstart=37 orderclear=37 premerge=37 end=688exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 headref=18 refs=18 decide=18 lintreuse=18 lintprep=37 indexed=37 lint=37 orderstart=37 orderclear=37 premerge=37 end=688
+20:05:33 #255164 run 48759383264.1: worker failed before a decision, retained for retry
+20:05:32 #120889 run b120889-d2c5d0dea765-r1797018939.3: held (tools/merger_hold.txt), review slot left available
+20:05:32 #156274 run b156274-ed543b48287a-r1797007547.3: held (tools/merger_hold.txt), review slot left available
+20:05:34 #255163 run 48759234661.1: 696s  Tphases=pr=1 prquery=1 headref=24 refs=24 decide=24 lintprep=64 indexed=65 lint=65 orderstart=65 orderclear=65 premerge=65 end=696exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=1 prquery=1 headref=24 refs=24 decide=24 lintprep=64 indexed=65 lint=65 orderstart=65 orderclear=65 premerge=65 end=696
+20:05:34 #255163 run 48759234661.1: worker failed before a decision, retained for retry
+20:05:39 #174034 run b174034-46ebf9833c36-r1797019175.3: 1s  Tphases=pr=0 end=1exit 0 
+20:05:39 #174268 run b174268-f604892209b9-r1797019178.3: 1s  Tphases=pr=0 end=1exit 0 
+20:05:41 #185045 run b185045-4f1e12160726.3: 1s  Tphases=pr=0 end=1exit 0 
+20:06:01 #193101 run b193101-6f3fe5c901ef.3: 2s  Tphases=pr=0 end=2exit 0 
+20:06:05 #193479 run b193479-6cf4de7050e9.3: 2s  Tphases=pr=1 end=2exit 0 
+20:06:10 #193480 run b193480-57019d811a02.3: 3s  Tphases=pr=0 end=3exit 0 
+20:06:24 #193853 run b193853-69dfedddf8cc.3: 8s  Tphases=pr=1 end=8exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=1 end=8
+20:06:24 #193853 run b193853-69dfedddf8cc.3: worker failed before a decision, retained for retry
+20:07:09 #194634 run b194634-52bdc842f7c5.3: 1s  Tphases=pr=0 end=1exit 0 
+20:07:11 #194939 run b194939-592a4930c256.3: 1s  Tphases=pr=0 end=1exit 0 
+20:07:19 #195398 run b195398-3b926849d1db.3: 2s  Tphases=pr=0 end=2exit 0 
+20:07:42 #169849 run b169849-745700aa6c4e.3: 128s  Tphases=pr=0 refs=127 decide=127 lint=127 end=128exit 0 
+20:07:45 #197133 run b197133-70c172c168c2.3: 0s  Tphases=pr=0 end=0exit 0 
+20:07:48 #197148 run b197148-80e44618f2e8.3: 2s  Tphases=pr=0 end=1exit 0 
+20:08:07 #194125 run b194125-9a69bff2f61c.3: 102s  Tphases=pr=0 refs=100 decide=101 lint=101 end=102exit 0 
+20:08:09 #168072 run b168072-f0d1ffb31e42-r1797019175.3: 155s  Tphases=pr=0 prquery=0 refs=121 decide=122 lintprep=144 indexed=145 lint=148 earlyonmain=148 premerge=148 end=154exit 0 already on main
+20:08:09 #168516 run b168516-cfec35f38c68.3: 155s  Tphases=pr=0 prquery=1 refs=111 decide=112 lintprep=143 indexed=144 lint=151 earlyonmain=151 premerge=151 end=155exit 0 already on main
+20:08:11 #198772 run b198772-a727ed2f285e.3: 1s  Tphases=pr=0 end=1exit 0 
+20:08:41 #199906 run b199906-d85d9214d8e0.3: 1s  Tphases=pr=0 end=0exit 0 
+20:08:42 #201594 run b201594-e5147519b9cc.3: 1s  Tphases=pr=0 end=1exit 0 
+20:08:43 #201968 run b201968-a481970010f9.3: 1s  Tphases=pr=0 end=1exit 0 
+20:08:45 #202117 run b202117-dae278a450f1.3: 1s  Tphases=pr=0 end=1exit 0 
+20:08:58 #202612 run b202612-eab26f86238b.3: 2s  Tphases=pr=0 end=2exit 0 
+20:09:03 #202994 run b202994-27dd0b0bab51.3: 3s  Tphases=pr=0 end=3exit 0 
+20:09:06 #195393 run b195393-b1d0fe0f7157.3: 115s  Tphases=pr=0 refs=112 decide=113 lint=114 end=115exit 0 
+20:09:12 #197008 run b197008-1580378990ab.3: 108s  Tphases=pr=0 refs=107 decide=108 lint=108 end=108exit 0 REJECTED
+without a comment
+20:09:17 #194696 run b194696-54a0b8d0698d.3: 127s  Tphases=pr=0 refs=126 decide=127 lint=127 end=127exit 0 
+20:09:17 #193853 run b193853-69dfedddf8cc.3: 1s  Tphases=pr=0 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 end=1
+20:09:17 #193853 run b193853-69dfedddf8cc.3: worker failed before a decision, retained for retry
+20:09:45 #197437 run b197437-ee67a6b69105.3: 116s  Tphases=pr=0 prquery=1 refs=70 decide=71 lintprep=106 indexed=107 lint=113 end=116exit 0 REJECTED
+20:09:48 #208158 run b208158-12a5ea3a07fc.3: 1s  Tphases=pr=0 end=1exit 0 
+20:10:10 #199605 run b199605-dc6687c4fd70.3: 118s  Tphases=pr=0 refs=116 decide=117 lint=117 end=117exit 0 
+20:10:22 #255172 run 48759645203.1: 793s  Tphases=pr=0 prquery=0 refs=97 decide=97 lintprep=137 indexed=138 lint=147 orderstart=147 orderclear=148 premerge=148 end=793exit 1 
+20:10:22 #255171 run 48759264082.1: 793s  Tphases=pr=0 prquery=0 headref=62 refs=62 decide=62 lintreuse=63 lintprep=67 indexed=68 lint=68 orderstart=68 orderunknown=99 premerge=100 end=793exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 headref=62 refs=62 decide=62 lintreuse=63 lintprep=67 indexed=68 lint=68 orderstart=68 orderunknown=99 premerge=100 end=793
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 refs=97 decide=97 lintprep=137 indexed=138 lint=147 orderstart=147 orderclear=148 premerge=148 end=793
+20:10:22 #255189 run 48759728757.1: 723s  Tphases=pr=0 prquery=0 refs=98 decide=99 lintprep=139 indexed=140 lint=142 orderstart=142 orderunknown=151 premerge=151 end=722exit 1 
+20:10:22 #255181 run 48759803267.1: 777s  Tphases=pr=0 prquery=1 refs=128 decide=128 lintprep=218 indexed=218 lint=223 orderstart=223 orderclear=223 premerge=223 end=777exit 1 
+20:10:22 #255172 run 48759645203.1: worker failed before a decision, retained for retry
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 refs=98 decide=99 lintprep=139 indexed=140 lint=142 orderstart=142 orderunknown=151 premerge=151 end=722
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=128 decide=128 lintprep=218 indexed=218 lint=223 orderstart=223 orderclear=223 premerge=223 end=777
+20:10:22 #255177 run 48759473558.1: 791s  Tphases=pr=0 prquery=1 refs=98 decide=99 lintprep=203 indexed=204 lint=205 orderstart=205 orderclear=205 premerge=205 end=791exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=98 decide=99 lintprep=203 indexed=204 lint=205 orderstart=205 orderclear=205 premerge=205 end=791
+20:10:22 #255171 run 48759264082.1: worker failed before a decision, retained for retry
+20:10:22 #255181 run 48759803267.1: worker failed before a decision, retained for retry
+20:10:22 #255189 run 48759728757.1: worker failed before a decision, retained for retry
+20:10:22 #255177 run 48759473558.1: worker failed before a decision, retained for retry
+20:10:22 #255191 run 48759727712.1: 720s  Tphases=pr=0 prquery=1 refs=99 decide=99 lintprep=181 indexed=182 lint=184 orderstart=184 orderclear=184 premerge=184 end=720exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=99 decide=99 lintprep=181 indexed=182 lint=184 orderstart=184 orderclear=184 premerge=184 end=720
+20:10:22 #255191 run 48759727712.1: worker failed before a decision, retained for retry
+20:10:23 #209158 run b209158-ae5150c31e5e.3: 878s  Tphases=pr=0 prquery=1 refs=127 decide=129 lintprep=168 indexed=170 lint=176 orderstart=176 orderclear=176 premerge=177 end=878exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=127 decide=129 lintprep=168 indexed=170 lint=176 orderstart=176 orderclear=176 premerge=177 end=878
+20:10:23 #209158 run b209158-ae5150c31e5e.3: worker failed before a decision, retained for retry
+20:10:23 #255182 run 48759561905.1: 778s  Tphases=pr=0 prquery=1 refs=86 decide=87 lintprep=192 indexed=193 lint=193 orderstart=193 orderclear=193 premerge=194 end=778exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=86 decide=87 lintprep=192 indexed=193 lint=193 orderstart=193 orderclear=193 premerge=194 end=778
+20:10:23 #255180 run 48759496351.1: 779s  Tphases=pr=0 prquery=0 refs=80 decide=80 lintprep=127 indexed=128 lint=131 orderstart=132 orderclear=132 premerge=133 end=779exit 1 
+20:10:23 #255182 run 48759561905.1: worker failed before a decision, retained for retry
+20:10:23 #255192 run 48759969974.1: 655s  Tphases=pr=0 prquery=1 refs=73 decide=73 lintprep=134 indexed=135 lint=138 orderstart=138 orderclear=138 premerge=139 end=655exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 refs=80 decide=80 lintprep=127 indexed=128 lint=131 orderstart=132 orderclear=132 premerge=133 end=779
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=73 decide=73 lintprep=134 indexed=135 lint=138 orderstart=138 orderclear=138 premerge=139 end=655
+20:10:23 #255180 run 48759496351.1: worker failed before a decision, retained for retry
+20:10:23 #255192 run 48759969974.1: worker failed before a decision, retained for retry
+20:10:24 #255174 run 48759379415.1: 794s  Tphases=pr=0 prquery=0 refs=102 decide=103 lintprep=206 indexed=207 lint=207 orderstart=207 orderclear=207 premerge=208 end=794exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 refs=102 decide=103 lintprep=206 indexed=207 lint=207 orderstart=207 orderclear=207 premerge=208 end=794
+20:10:24 #255174 run 48759379415.1: worker failed before a decision, retained for retry
+20:10:24 #255175 run 48759442260.1: 794s  Tphases=pr=0 prquery=1 refs=95 decide=96 lintprep=138 indexed=140 lint=142 orderstart=142 orderclear=142 premerge=142 end=794exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=95 decide=96 lintprep=138 indexed=140 lint=142 orderstart=142 orderclear=142 premerge=142 end=794
+20:10:24 #255175 run 48759442260.1: worker failed before a decision, retained for retry
+20:10:24 #255187 run 48759696966.1: 742s  Tphases=pr=0 prquery=1 refs=72 decide=74 lintprep=85 indexed=87 lint=93 orderstart=93 orderclear=94 premerge=94 end=741exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=72 decide=74 lintprep=85 indexed=87 lint=93 orderstart=93 orderclear=94 premerge=94 end=741
+20:10:24 #255187 run 48759696966.1: worker failed before a decision, retained for retry
+20:10:24 #209484 run b209484-e1a0792cb8c7.3: 879s  Tphases=pr=0 prquery=1 refs=99 decide=99 lintprep=156 indexed=157 lint=157 orderstart=157 orderclear=157 premerge=158 end=879exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=99 decide=99 lintprep=156 indexed=157 lint=157 orderstart=157 orderclear=157 premerge=158 end=879
+20:10:24 #209484 run b209484-e1a0792cb8c7.3: worker failed before a decision, retained for retry
+20:10:25 #255188 run 48759990059.1: 742s  Tphases=pr=0 prquery=1 refs=72 decide=73 lintprep=86 indexed=87 lint=87 orderstart=87 orderunknown=90 premerge=90 end=742exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=72 decide=73 lintprep=86 indexed=87 lint=87 orderstart=87 orderunknown=90 premerge=90 end=742
+20:10:25 #255190 run 48759737371.1: 723s  Tphases=pr=0 prquery=1 refs=98 decide=98 lintprep=178 indexed=179 lint=181 orderstart=181 orderclear=182 premerge=182 end=723exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=98 decide=98 lintprep=178 indexed=179 lint=181 orderstart=181 orderclear=182 premerge=182 end=723
+20:10:25 #255188 run 48759990059.1: worker failed before a decision, retained for retry
+20:10:25 #255190 run 48759737371.1: worker failed before a decision, retained for retry
+20:10:25 #255183 run 48759561618.1: 777s  Tphases=pr=0 prquery=0 refs=78 decide=79 lintprep=121 indexed=122 lint=122 orderstart=122 orderunknown=125 premerge=125 end=777exit 1 
+20:10:25 #255185 run 48759851363.1: 743s  Tphases=pr=0 prquery=1 refs=71 decide=72 lintprep=85 indexed=86 lint=87 orderstart=87 orderunknown=91 premerge=91 end=743exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 refs=78 decide=79 lintprep=121 indexed=122 lint=122 orderstart=122 orderunknown=125 premerge=125 end=777
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=71 decide=72 lintprep=85 indexed=86 lint=87 orderstart=87 orderunknown=91 premerge=91 end=743
+20:10:25 #255183 run 48759561618.1: worker failed before a decision, retained for retry
+20:10:25 #255185 run 48759851363.1: worker failed before a decision, retained for retry
+20:10:26 #208853 run b208853-1be83e9e9b0f.3: 883s  Tphases=pr=0 prquery=0 refs=104 decide=104 lintprep=155 indexed=155 lint=156 orderstart=156 orderclear=156 premerge=156 end=883exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 refs=104 decide=104 lintprep=155 indexed=155 lint=156 orderstart=156 orderclear=156 premerge=156 end=883
+20:10:26 #208853 run b208853-1be83e9e9b0f.3: worker failed before a decision, retained for retry
+20:10:27 #255179 run 48759492543.1: 782s  Tphases=pr=0 prquery=0 refs=84 decide=85 lintprep=187 indexed=188 lint=190 orderstart=190 orderclear=191 premerge=191 end=782exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 refs=84 decide=85 lintprep=187 indexed=188 lint=190 orderstart=190 orderclear=191 premerge=191 end=782
+20:10:27 #255170 run 48759202522.1: 797s  Tphases=pr=0 prquery=0 refs=99 decide=99 lintprep=203 indexed=205 lint=205 orderstart=205 orderclear=205 premerge=206 end=797exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 refs=99 decide=99 lintprep=203 indexed=205 lint=205 orderstart=205 orderclear=205 premerge=206 end=797
+20:10:27 #255179 run 48759492543.1: worker failed before a decision, retained for retry
+20:10:27 #255170 run 48759202522.1: worker failed before a decision, retained for retry
+20:10:27 #255178 run 48759490798.1: 784s  Tphases=pr=0 prquery=0 refs=85 decide=85 lintprep=127 indexed=128 lint=137 orderstart=137 orderclear=137 premerge=137 end=784exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 refs=85 decide=85 lintprep=127 indexed=128 lint=137 orderstart=137 orderclear=137 premerge=137 end=784
+20:10:27 #195312 run b195312-7dc9725a8711.3: 889s  Tphases=pr=0 prquery=1 refs=81 decide=82 lintprep=160 indexed=162 lint=162 orderstart=162 orderclear=162 premerge=162 end=889exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=81 decide=82 lintprep=160 indexed=162 lint=162 orderstart=162 orderclear=162 premerge=162 end=889
+20:10:27 #255178 run 48759490798.1: worker failed before a decision, retained for retry
+20:10:27 #195312 run b195312-7dc9725a8711.3: worker failed before a decision, retained for retry
+20:10:27 #255193 run 48759728159.1: 653s  Tphases=pr=0 prquery=1 refs=89 decide=89 lintmirror=114 lintprep=155 indexed=155 lint=162 orderstart=162 orderclear=162 premerge=162 end=653exit 1 
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 refs=89 decide=89 lintmirror=114 lintprep=155 indexed=155 lint=162 orderstart=162 orderclear=162 premerge=162 end=653
+20:10:27 #255193 run 48759728159.1: worker failed before a decision, retained for retry
+20:10:28 queue: 14 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+20:10:29 #133571 run 48833379183.1: held (tools/merger_hold.txt), no verdict yet
+20:10:29 #133586 run 48836185145.1: held (tools/merger_hold.txt), no verdict yet
+20:10:30 #134297 run 48833855301.1: held (tools/merger_hold.txt), no verdict yet
+20:10:30 #134249 run 48834392351.1: held (tools/merger_hold.txt), no verdict yet
+20:10:30 #134312 run 48834463389.1: held (tools/merger_hold.txt), no verdict yet
+20:10:30 #134416 run 48834985247.1: held (tools/merger_hold.txt), no verdict yet
+20:10:30 #134382 run 48834399287.1: held (tools/merger_hold.txt), no verdict yet
+20:10:30 #134474 run 48835231536.1: held (tools/merger_hold.txt), no verdict yet
+20:10:30 #134486 run 48835699159.1: held (tools/merger_hold.txt), no verdict yet
+20:10:30 #134552 run 48835586069.1: held (tools/merger_hold.txt), no verdict yet
+20:10:31 #134729 run 48839843825.1: held (tools/merger_hold.txt), no verdict yet
+20:10:37 queue: 32 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+20:10:31 #120889 run b120889-d2c5d0dea765-r1797018939.3: held (tools/merger_hold.txt), review slot left available
+20:10:39 #134737 run 48839551737.1: held (tools/merger_hold.txt), no verdict yet
+20:10:39 #134781 run 48836180172.1: held (tools/merger_hold.txt), no verdict yet
+20:10:39 #134786 run 48836406112.1: held (tools/merger_hold.txt), no verdict yet
+20:10:40 #134944 run 48836776764.1: held (tools/merger_hold.txt), no verdict yet
+20:10:40 #135088 run 48836688736.1: held (tools/merger_hold.txt), no verdict yet
+20:10:40 #135335 run 48837174141.1: held (tools/merger_hold.txt), no verdict yet
+20:10:40 #135339 run 48839544171.1: held (tools/merger_hold.txt), no verdict yet
+20:10:40 #135376 run 48838015191.1: held (tools/merger_hold.txt), no verdict yet
+20:10:40 #135504 run 48838003329.1: held (tools/merger_hold.txt), no verdict yet
+20:10:41 #212208 run b212208-ce9b4023b78a.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+20:10:44 #213742 run b213742-7ae8593c3a69.3: 4s  Tphases=pr=0 end=4exit 0 
+20:10:44 #213969 run b213969-5bacb951c777.3: 2s  Tphases=pr=0 end=1exit 0 
+20:10:45 #214107 run b214107-135462ea94e2.3: 1s  Tphases=pr=0 end=1exit 0 
+20:10:45 #214611 run b214611-0fca0babdd8c.3: 2s  Tphases=pr=0 prquery=1 end=2exit 0 
+20:10:45 #215387 run b215387-78c082369d36.3: 1s  Tphases=pr=0 end=1exit 0 
+20:10:45 #215273 run b215273-a5741387a15d.3: 2s  Tphases=pr=0 end=1exit 0 
+20:10:46 #215286 run b215286-dfa74f360efe.3: 2s  Tphases=pr=0 end=1exit 0 
+20:10:46 #214633 run b214633-bf79ac63160d.3: 2s  Tphases=pr=1 end=2exit 0 
+20:10:46 #215408 run b215408-d7214770461d.3: 2s  Tphases=pr=0 end=2exit 0 
+20:10:46 #215509 run b215509-bf34a3649b10.3: 2s  Tphases=pr=0 prquery=1 end=1exit 0 
+20:10:49 #217173 run b217173-e223de0deb6b.3: 1s  Tphases=pr=0 prquery=1 end=1exit 0 
+20:10:50 #218309 run b218309-1f14a89ae8b4.3: 2s  Tphases=pr=0 prquery=1 end=2exit 0 
+20:10:50 #218124 run b218124-a44cca18d3e4.3: 2s  Tphases=pr=0 end=2exit 0 
+20:10:50 #218876 run b218876-441bec6f7618.3: 2s  Tphases=pr=1 end=2exit 0 
+20:10:50 #218955 run b218955-3200d5c1ada1.3: 2s  Tphases=pr=0 end=1exit 0 
+20:10:51 #219671 run b219671-e9f90e6260ae.3: 2s  Tphases=pr=1 prquery=2 end=2exit 0 
+20:10:51 #219026 run b219026-2b02c58630e5.3: 2s  Tphases=pr=0 end=2exit 0 
+20:10:51 #219472 run b219472-79dbb1269466.3: 2s  Tphases=pr=0 end=2exit 0 
+20:10:52 #218192 run b218192-f010c8a0f0a3.3: 4s  Tphases=pr=0 end=4exit 0 
+20:10:57 #205109 run b205109-e376772b48b0.3: 110s  Tphases=pr=0 refs=108 decide=109 lint=109 end=110exit 0 
+20:10:58 #219725 run b219725-11b0705fed29.3: 8s  Tphases=pr=0 end=8exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 end=8
+20:10:59 #219725 run b219725-11b0705fed29.3: worker failed before a decision, retained for retry
+20:10:59 #219794 run b219794-3e81928a8fc2.3: 2s  Tphases=pr=0 end=1exit 0 
+20:11:00 #220217 run b220217-a3d012288c48.3: 2s  Tphases=pr=0 prquery=1 end=1exit 0 
+20:11:00 #220045 run b220045-89aec4130304.3: 3s  Tphases=pr=0 prquery=1 end=2exit 0 
+20:11:00 #220230 run b220230-40f6a3313ced.3: 2s  Tphases=pr=0 end=2exit 0 
+20:11:01 #221153 run b221153-50e47bfc6517.3: 3s  Tphases=pr=0 end=2exit 0 
+20:11:01 #221708 run b221708-35131c6f77f5.3: 3s  Tphases=pr=0 end=2exit 0 
+20:11:02 #221204 run b221204-4853d8ce1661.3: 3s  Tphases=pr=0 end=2exit 0 
+20:11:02 #222124 run b222124-d62c6a4d3831.3: 3s  Tphases=pr=0 prquery=1 end=2exit 0 
+20:11:03 #221970 run b221970-ccae51c6ce73.3: 4s  Tphases=pr=1 end=4exit 0 
+20:11:03 #202888 run b202888-638eaddf6bb2.3: 127s  Tphases=pr=0 prquery=0 refs=125 end=126exit 0 
+20:11:03 #202888 run b202888-638eaddf6bb2.3: held: statement mo-391547 is flagged, no verdict yet
+20:11:04 #222537 run b222537-1ae6dfded7b2.3: 2s  Tphases=pr=0 prquery=0 end=1exit 0 
+20:11:05 #222300 run b222300-9a8b1565005a.3: 3s  Tphases=pr=0 end=2exit 0 
+20:11:06 #222280 run b222280-d504613550b9.3: 4s  Tphases=pr=0 end=4exit 0 
+20:11:06 #222621 run b222621-aeeb589f0e5b.3: 2s  Tphases=pr=0 end=2exit 0 
+20:11:07 #222726 run b222726-c8266b19bec7.3: 2s  Tphases=pr=0 end=1exit 0 
+20:11:07 #222754 run b222754-1db5f3134c4d.3: 3s  Tphases=pr=0 end=2exit 0 
+20:11:07 #223063 run b223063-5bf0dbd1aca5.3: 2s  Tphases=pr=0 end=2exit 0 
+20:11:07 #223030 run b223030-15fe2fc76ec4.3: 3s  Tphases=pr=0 end=2exit 0 
+20:11:08 #223414 run b223414-4b3f94bbdc5e.3: 2s  Tphases=pr=0 prquery=2 end=2exit 0 
+20:11:08 #223646 run b223646-6a2de95dade2.3: 3s  Tphases=pr=1 end=3exit 0 
+20:11:09 #223765 run b223765-2c041ca6d88e.3: 3s  Tphases=pr=0 prquery=1 end=2exit 0 
+20:11:13 #205563 run b205563-ce78a8da2624.3: 115s  Tphases=pr=0 refs=113 decide=114 lint=114 end=115exit 0 
+20:11:16 #224307 run b224307-964b22ccbb20.3: 1s  Tphases=pr=0 end=1exit 0 
+20:11:16 #223775 run b223775-695723078fad.3: 2s  Tphases=pr=0 end=1exit 0 
+20:11:29 #205662 run b205662-44469adc8079.3: 125s  Tphases=pr=1 refs=122 decide=123 lint=123 end=125exit 0 
+20:11:39 #259453 run 48865622689.1: 69s  Tphases=pr=0 refs=67 decide=67 lint=67 end=69exit 0 
+20:11:56 #209002 run b209002-9ad43a734b63.3: 127s  Tphases=pr=0 refs=126 decide=126 lint=126 end=127exit 0 
+20:12:18 #204693 run b204693-4f192d4f11ac.3: 192s  Tphases=pr=0 prquery=1 refs=94 decide=95 lintprep=182 indexed=183 lint=187 earlyonmain=187 premerge=187 end=191exit 0 already on main
+20:12:47 #213928 run b213928-fc9237e25b6a.3: 124s  Tphases=pr=0 refs=121 decide=122 lint=122 end=123exit 0 
+20:12:55 #193853 run b193853-69dfedddf8cc.3: 5s  Tphases=pr=1 end=5exit 0 
+20:13:05 #255198 run 48759738522.1: 520s  Tphases=pr=0 prquery=1 refs=116 decide=117 lintprep=218 indexed=219 lint=219 orderstart=220 orderstop=520 end=520exit 1 
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=1 refs=116 decide=117 lintprep=218 indexed=219 lint=219 orderstart=220 orderstop=520 end=520
+20:13:05 #255198 run 48759738522.1: worker failed before a decision, retained for retry
+20:13:09 #255202 run 48759738849.1: 516s  Tphases=pr=0 prquery=0 refs=78 decide=79 lintprep=208 indexed=209 lint=214 orderstart=214 orderstop=514 end=514exit 1 
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=0 refs=78 decide=79 lintprep=208 indexed=209 lint=214 orderstart=214 orderstop=514 end=514
+20:13:09 #255202 run 48759738849.1: worker failed before a decision, retained for retry
+20:13:12 #223680 run b223680-0f5ec2b33226.3: 127s  Tphases=pr=0 refs=123 decide=124 lint=124 end=126exit 0 
+20:13:20 #255097 run 48758083401.1: 125s  Tphases=pr=0 prquery=1 refs=75 decide=75 lintprep=117 indexed=118 lint=121 earlyonmain=121 premerge=121 end=125exit 0 already on main
+20:13:24 #255123 run 48758301448.1: 129s  Tphases=pr=0 prquery=2 refs=72 decide=73 lintprep=117 indexed=119 lint=123 earlyonmain=123 premerge=123 end=129exit 0 already on main
+20:13:50 #220017 run b220017-c62e60714788.3: 173s  Tphases=pr=0 prquery=2 refs=113 decide=114 lintprep=154 indexed=156 lint=165 earlyonmain=165 premerge=165 end=173exit 0 already on main
+20:13:55 #219725 run b219725-11b0705fed29.3: 1s  Tphases=pr=0 end=1exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 end=1
+20:13:55 #219725 run b219725-11b0705fed29.3: worker failed before a decision, retained for retry
